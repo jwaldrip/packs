@@ -15,7 +15,7 @@ on:
       - iyi.mod
       - iyi.sum
   push:
-    branches: [master]
+    branches: [ci-probe/docs-renderer-1203]
     paths:
       - .github/workflows/docs-renderer.yml
       - src/docs_renderer.iyi
